@@ -1,0 +1,230 @@
+Create a premium, modern, luxury fashion e-commerce website for a clothing brand called “QASR” using only HTML, CSS, and JavaScript.
+
+The website structure, animations, layout style, section organization, scrolling experience, visual hierarchy, and premium aesthetic should be highly inspired by this reference website: https://yahyablade.com/
+
+The brand identity is luxury, royal, elegant, masculine, powerful, and minimalist.
+The provided golden lion logo represents the brand identity and must be integrated professionally throughout the website.
+
+GENERAL DESIGN REQUIREMENTS:
+
+Dark luxury theme (black, deep charcoal, dark gray backgrounds)
+
+Gold accents (#D4AF37 or similar luxury gold)
+
+Smooth scrolling
+
+High-end fashion brand aesthetic
+
+Fully responsive for desktop, tablet, and mobile
+
+Modern animations and transitions
+
+Premium typography
+
+Cinematic hero section
+
+Elegant hover effects
+
+Professional spacing and section transitions
+
+Glassmorphism or subtle blur effects where appropriate
+
+Smooth fade-in animations while scrolling
+
+Sticky modern navbar
+
+Fast and clean UI/UX
+
+Minimalist but visually powerful design
+
+TECH STACK:
+
+Pure HTML5
+
+Pure CSS3
+
+Vanilla JavaScript
+
+No frameworks
+
+Use organized folders: /assets /css /js /images
+
+WEBSITE SECTIONS:
+
+HERO SECTION
+
+Fullscreen hero banner
+
+Background video or luxury fashion image slideshow
+
+Display the QASR golden lion logo prominently
+
+Elegant animated heading: “QASR — Wear Power”
+
+Subtitle describing the brand
+
+Luxury CTA buttons: “Shop Collection” “Discover More”
+
+Smooth parallax or cinematic movement
+
+PREMIUM NAVBAR
+
+Transparent at top
+
+Turns solid black on scroll
+
+Logo on left
+
+Navigation links: Home Collection About Lookbook Testimonials Contact
+
+Mobile hamburger menu with smooth animation
+
+COLLECTION SECTION
+
+Premium clothing cards
+
+Display luxury products: Hoodies T-Shirts Jackets Pants Accessories
+
+Product cards should include: Product image Name Price Hover animation “Add to Cart” button
+
+Stylish grid layout similar to luxury fashion stores
+
+ABOUT BRAND SECTION
+
+Elegant storytelling about QASR
+
+Mention luxury, confidence, power, royalty, identity
+
+Add animated text reveal effects
+
+Include logo presentation
+
+LOOKBOOK / GALLERY SECTION
+
+Fashion editorial style gallery
+
+Masonry or modern grid layout
+
+Hover zoom effects
+
+Smooth transitions
+
+Showcase luxury streetwear aesthetics
+
+FEATURED PRODUCTS SECTION
+
+Highlight best-selling items
+
+Horizontal premium slider/carousel
+
+Smooth JS animations
+
+TESTIMONIALS SECTION
+
+Modern glassmorphism cards
+
+Customer reviews
+
+Animated appearance effects
+
+STATS / BRAND NUMBERS SECTION
+
+Animated counters
+
+Example: +10K Customers +250 Products +40 Countries
+
+CONTACT SECTION
+
+Luxury contact form
+
+Name
+
+Email
+
+Message
+
+Stylish gold submit button
+
+Embedded map placeholder
+
+Social media icons
+
+FOOTER
+
+Elegant black/gold footer
+
+Quick links
+
+Social links
+
+Copyright
+
+Small logo version
+
+SPECIAL EFFECTS:
+
+Smooth scrolling
+
+Scroll-triggered animations
+
+Hover glow effects in gold
+
+Elegant button transitions
+
+Premium loading animation
+
+Subtle particle background optional
+
+Cinematic reveal animations
+
+TYPOGRAPHY:
+
+Use elegant luxury fonts from Google Fonts: Cinzel Poppins Montserrat Playfair Display
+
+COLOR PALETTE:
+
+Black: #000000
+
+Dark Gray: #111111
+
+Gold: #D4AF37
+
+Soft Gold Highlights
+
+White text for contrast
+
+ADDITIONAL REQUIREMENTS:
+
+Code must be clean and professional
+
+Use semantic HTML
+
+Fully commented code
+
+Responsive media queries
+
+Modern CSS animations
+
+Reusable CSS classes
+
+Organized JavaScript
+
+Smooth UX similar to premium luxury brand websites
+
+EXTRA FEATURES:
+
+Shopping cart sidebar (front-end only)
+
+Product filtering by category
+
+Search bar
+
+Newsletter subscription section
+
+Back-to-top button
+
+Lazy-loaded images
+
+SEO-friendly structure
+
+The final result should feel like a premium luxury fashion brand website similar to high-end streetwear and designer brands, with a visual experience close to the reference website but customized uniquely for the QASR identity and golden lion branding.

@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "TVflDKcfrnwt0pzpaGSO5"
+uri = "file://artifacts/qasr/public/images/hero.png"
+type = "image"
+title = "Hero cinematic fashion background"
+
+[[generated]]
+id = "4zESenj_-vnoOJY8_dPmL"
+uri = "file://artifacts/qasr/public/images/product-1.png"
+type = "image"
+title = "Luxury black hoodie"
+
+[[generated]]
+id = "liRLAJOZRZh8nDWGdYvPr"
+uri = "file://artifacts/qasr/public/images/product-2.png"
+type = "image"
+title = "Luxury black t-shirt"
+
+[[generated]]
+id = "xxYXWLcqM8jMw5xDuNhIy"
+uri = "file://artifacts/qasr/public/images/product-3.png"
+type = "image"
+title = "Luxury bomber jacket"
+
+[[generated]]
+id = "DhcJhntC91ePHmvaznbXC"
+uri = "file://artifacts/qasr/public/images/product-4.png"
+type = "image"
+title = "Luxury cargo pants"
+
+[[generated]]
+id = "rCTL48wQ-6GWBNzbbeUUN"
+uri = "file://artifacts/qasr/public/images/product-5.png"
+type = "image"
+title = "Luxury baseball cap"
+
+[[generated]]
+id = "WlRv1a8Rmk1N3ViKcd2Wv"
+uri = "file://artifacts/qasr/public/images/product-6.png"
+type = "image"
+title = "Luxury gold necklace"
+
+[[generated]]
+id = "hXfPQQXO7OkM0T5xqESHh"
+uri = "file://artifacts/qasr/public/images/lookbook-1.png"
+type = "image"
+title = "Lookbook shot 1"
+
+[[generated]]
+id = "-0yOuYrM8KjK5DEle7Vma"
+uri = "file://artifacts/qasr/public/images/lookbook-2.png"
+type = "image"
+title = "Lookbook shot 2"
+
+[[generated]]
+id = "TBcLhAU4LviiUUtua7-sv"
+uri = "file://artifacts/qasr/public/images/lookbook-3.png"
+type = "image"
+title = "Lookbook shot 3"
